@@ -2,15 +2,19 @@
 
 import { useEffect, useMemo, useRef, useState } from "react"
 import Link from "next/link"
+import { usePathname } from "next/navigation"
 import { Menu, X, ChevronDown } from "lucide-react"
+import { HeaderDemo } from "@/components/header-demo"
 
 type NavLink = { label: string; href: string }
 type NavItem = NavLink | { label: string; children: NavLink[] }
 
 export function Header() {
+  const pathname = usePathname()
+
   const navItems = useMemo<NavItem[]>(
     () => [
-      { label: "Home", href: "/" }, 
+      { label: "Home", href: "/" },
       // {
       //   label: "Your Industry",
       //   children: [ 
@@ -19,10 +23,10 @@ export function Header() {
       //   ],
       // },     
       { label: "About Us", href: "/overview" },
-      { label: "Portfolio", href: "/work" },
       { label: "Solutions", href: "/services" },
-      { label: "Case Studies", href: "/case-studies" },        
-      { label: "Testimonials", href: "/testimonials" }, 
+      { label: "Case Studies", href: "/case-studies" },
+      { label: "Portfolio", href: "/work" },
+      { label: "Testimonials", href: "/testimonials" },
       { label: "Contact Us", href: "/Reach_Us#form-section" },
     ],
     []
@@ -61,6 +65,10 @@ export function Header() {
   useEffect(() => {
     if (!mobileOpen) setMobileAccordion(null)
   }, [mobileOpen])
+
+  if (pathname?.startsWith("/home-demo")) {
+    return <HeaderDemo />
+  }
 
   const isDropdownItem = (item: NavItem): item is { label: string; children: NavLink[] } =>
     "children" in item
@@ -111,9 +119,8 @@ export function Header() {
                   </button>
 
                   <div
-                    className={`absolute left-0 top-full pt-3 transition-all duration-150 ${
-                      isOpen ? "opacity-100 translate-y-0 pointer-events-auto" : "opacity-0 -translate-y-1 pointer-events-none"
-                    }`}
+                    className={`absolute left-0 top-full pt-3 transition-all duration-150 ${isOpen ? "opacity-100 translate-y-0 pointer-events-auto" : "opacity-0 -translate-y-1 pointer-events-none"
+                      }`}
                   >
                     <div className="min-w-56 rounded-xl border border-border bg-background shadow-lg p-2">
                       {item.children.map((sub) => (

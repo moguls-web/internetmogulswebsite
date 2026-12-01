@@ -15,7 +15,16 @@ pnpm-lock.yaml
 *.mp4
 public/**/*.mp4
 
-
+# archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.bz2
+*.xz
+*.wim
+*.iso
 # env files (can opt-in for committing if needed)
 .env*
 
