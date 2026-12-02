@@ -17,7 +17,7 @@ export function Hero() {
             Your hotel&apos;s social media. <span className="text-primary">A month ahead.</span> On brand.
           </h1>
           <p className="text-pretty text-lg leading-relaxed text-muted-foreground">
-            mi social turns your property photos into a full month of on-brand posts. Plan, create, approve and
+            MI SOCIAL turns your property photos into a full month of on-brand posts. Plan, create, approve and
             schedule in one place, so your GM can run the hotel and your brand team can finally relax.
           </p>
           <div className="flex flex-col gap-3 sm:flex-row">

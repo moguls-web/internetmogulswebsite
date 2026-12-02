@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { Eyebrow, Wrap } from "./parts"
 
 const facts = [
@@ -17,6 +18,15 @@ const cases = [
   ["+438%", "increase in revenue", "Moksha Himalaya Spa Resort"],
   ["59%", "more direct booking revenue", "Celebrity Resort"],
   ["₹14.7L+", "direct bookings from Google Ads", "Hard Rock Hotel"],
+]
+
+const voices = [
+  { name: "Mr. Vikramjit Singh", hotel: "Lemon Tree Hotels", image: "/VikramjitSingh.jpg" },
+  { name: "Mrs. Divya Agha", hotel: "Fortune Hotels", image: "/Divya-Agha.jpg" },
+  { name: "Mr. Mansur Mehta", hotel: "Suba Hotels", image: "/MansurMehta.jpg" },
+  { name: "Mr. Rameshvar Shah", hotel: "Royal Tulip, Chitwan", image: "/Rameshvar-Shah.jpg" },
+  { name: "Mr. Arun Arora", hotel: "The Corinthians Pune", image: "/ArunArora.jpg" },
+  { name: "Mr. Danish Din", hotel: "The Grand Dragon Ladakh", image: "/DanishDin.jpg" },
 ]
 
 export function VnCredibility() {
@@ -95,6 +105,41 @@ export function VnCredibility() {
             . They are not Venue Nexus product results.
           </p>
         </div>
+      </Wrap>
+
+      <Wrap className="mt-16 border-t border-vn-line pt-12">
+        <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <Eyebrow>Trusted leadership</Eyebrow>
+            <h3 className="mt-2 text-2xl font-bold tracking-[-0.02em] text-vn-ink">
+              Hoteliers who work with our team
+            </h3>
+          </div>
+          <p className="text-sm text-vn-ink2">Hospitality leaders across India &amp; South Asia</p>
+        </div>
+
+        <ul className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+          {voices.map((voice) => (
+            <li
+              key={voice.name}
+              className="group flex flex-col overflow-hidden rounded-2xl border border-vn-line bg-white transition-shadow duration-300 hover:shadow-[0_12px_28px_-18px_rgba(17,17,17,0.35)]"
+            >
+              <div className="relative aspect-[4/5] w-full overflow-hidden bg-vn-soft">
+                <Image
+                  src={voice.image}
+                  alt={voice.name}
+                  fill
+                  sizes="(min-width: 1024px) 16vw, (min-width: 640px) 33vw, 50vw"
+                  className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                />
+              </div>
+              <div className="flex flex-1 flex-col justify-center p-3.5">
+                <span className="text-sm font-bold leading-snug text-vn-ink">{voice.name}</span>
+                <span className="mt-0.5 text-xs leading-snug text-vn-ink2">{voice.hotel}</span>
+              </div>
+            </li>
+          ))}
+        </ul>
       </Wrap>
     </section>
   )

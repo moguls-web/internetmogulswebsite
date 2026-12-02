@@ -21,7 +21,7 @@ const features: Feature[] = [
     id: 'reels',
     icon: Clapperboard,
     title: 'Reels from your own photos',
-    summary: 'Pick a moment. mi social cuts the reel, adds music and text, and ends on your brand card.',
+    summary: 'Pick a moment. MI SOCIAL cuts the reel, adds music and text, and ends on your brand card.',
     url: 'Reel studio',
     Panel: PanelReels,
   },
@@ -93,14 +93,12 @@ export function FeatureSuite() {
                     setActiveId(next.id)
                     document.getElementById(`tab-${next.id}`)?.focus()
                   }}
-                  className={`flex items-start gap-4 rounded-[1.35rem] border p-4 text-left transition-colors lg:p-5 ${
-                    isActive ? 'border-foreground bg-card shadow-sm' : 'border-transparent hover:bg-card/60'
-                  }`}
+                  className={`flex items-start gap-4 rounded-[1.35rem] border p-4 text-left transition-colors lg:p-5 ${isActive ? 'border-foreground bg-card shadow-sm' : 'border-transparent hover:bg-card/60'
+                    }`}
                 >
                   <span
-                    className={`flex size-10 shrink-0 items-center justify-center rounded-[1.05rem] ${
-                      isActive ? 'bg-primary text-primary-foreground' : 'bg-card text-foreground'
-                    }`}
+                    className={`flex size-10 shrink-0 items-center justify-center rounded-[1.05rem] ${isActive ? 'bg-primary text-primary-foreground' : 'bg-card text-foreground'
+                      }`}
                   >
                     <Icon className="size-5" aria-hidden="true" />
                   </span>

@@ -145,9 +145,8 @@ export function GroupConsole() {
             {sidebar.map(({ icon: Icon, label, active, badge }) => (
               <li
                 key={label}
-                className={`flex items-center gap-3 rounded-[0.75rem] px-3 py-2.5 text-sm font-semibold ${
-                  active ? 'bg-card text-foreground shadow-sm' : 'text-muted-foreground'
-                }`}
+                className={`flex items-center gap-3 rounded-[0.75rem] px-3 py-2.5 text-sm font-semibold ${active ? 'bg-card text-foreground shadow-sm' : 'text-muted-foreground'
+                  }`}
               >
                 <Icon className={`size-4 ${active ? 'text-primary' : ''}`} aria-hidden="true" />
                 {label}
@@ -207,9 +206,8 @@ export function GroupConsole() {
                         type="button"
                         onClick={() => setSelectedId(p.id)}
                         aria-pressed={isSelected}
-                        className={`flex w-full items-center gap-3 rounded-[1.05rem] border p-2.5 text-left transition-colors hover:bg-muted/60 ${
-                          isSelected ? 'border-foreground bg-muted/60' : ''
-                        }`}
+                        className={`flex w-full items-center gap-3 rounded-[1.05rem] border p-2.5 text-left transition-colors hover:bg-muted/60 ${isSelected ? 'border-foreground bg-muted/60' : ''
+                          }`}
                       >
                         <span className="relative size-11 shrink-0 overflow-hidden rounded-[0.75rem]">
                           <Image src={p.image} alt="" fill sizes="44px" className="object-cover" />
@@ -262,7 +260,7 @@ export function GroupConsole() {
                       className="inline-flex h-10 items-center justify-center gap-2 rounded-[0.75rem] bg-primary px-4 text-sm font-bold text-primary-foreground transition duration-200 hover:bg-primary-hover shadow-[0_8px_20px_-8px_rgba(223,16,40,0.55)] motion-safe:hover:-translate-y-px motion-safe:active:translate-y-0 active:scale-[0.98]"
                     >
                       <Sparkles className="size-4" aria-hidden="true" />
-                      Fill with mi social
+                      Fill with MI SOCIAL
                     </button>
                   </>
                 )

@@ -13,10 +13,10 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b bg-background/90 shadow-[0_1px_0_rgba(17,17,17,0.02),0_8px_24px_-20px_rgba(17,17,17,0.3)] backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-6 px-4 md:px-8">
-        <Link href="/" className="flex items-center" aria-label="mi social home">
+        <Link href="/" className="flex items-center" aria-label="MI SOCIAL home">
           <Image
             src="/mi-social/logo.png"
-            alt="mi social"
+            alt="MI SOCIAL"
             width={1104}
             height={287}
             priority

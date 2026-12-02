@@ -30,7 +30,7 @@ export function StandaloneLogic() {
             </h2>
             <p className="text-pretty text-lg leading-relaxed text-muted-foreground">
               Most independent hotels post when they remember, and post the same pool photo again. A good calendar
-              balances what you sell, when guests plan, and which moments matter in your market. mi social builds
+              balances what you sell, when guests plan, and which moments matter in your market.MI SOCIAL builds
               that logic in for you.
             </p>
 
@@ -60,7 +60,7 @@ export function StandaloneLogic() {
                   </li>
                 ))}
               </ul>
-              <p className="text-xs text-muted-foreground">Illustrative mix. mi social adapts it to your property and goals.</p>
+              <p className="text-xs text-muted-foreground">Illustrative MI SOCIAL adapts it to your property and goals.</p>
             </div>
 
             <div className="flex flex-col gap-3">
@@ -76,7 +76,7 @@ export function StandaloneLogic() {
           </div>
 
           <div className="flex flex-col gap-4">
-            <p className="text-sm font-semibold text-muted-foreground">A sample week, planned by mi social</p>
+            <p className="text-sm font-semibold text-muted-foreground">A sample week, planned by MI SOCIAL</p>
             <ol className="flex flex-col gap-4">
               {week.map((item) => (
                 <li key={item.day} className="flex items-center gap-4 rounded-[1.35rem] border bg-card p-3">

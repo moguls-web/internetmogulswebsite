@@ -20,19 +20,19 @@ export function SiteFooter() {
           <div className="flex items-center gap-3">
             <a
               href="#top"
-              aria-label="mi social by Internet Moguls, back to top"
+              aria-label="MI SOCIAL by Internet Moguls, back to top"
               className="flex shrink-0 items-center rounded-[0.75rem] bg-white px-3 py-2"
             >
               <Image
                 src="/mi-social/logo.png"
-                alt="mi social by Internet Moguls"
+                alt="MI SOCIAL by Internet Moguls"
                 width={1104}
                 height={287}
                 className="h-9 w-auto"
               />
             </a>
             <span>
-              mi social by Hotel Moguls · Made by{' '}
+              MI SOCIAL by Hotel Moguls · Made by{' '}
               <a
                 href="https://www.internetmoguls.com"
                 target="_blank"

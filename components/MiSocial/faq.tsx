@@ -2,7 +2,7 @@ import { Plus } from 'lucide-react'
 
 const faqs = [
   {
-    q: 'How is mi social different from generic AI content tools?',
+    q: 'How is MI SOCIAL different from generic AI content tools?',
     a: 'It is built only for hotels, by a team that has marketed and run hotels since 2009. Calendars are planned around rooms, F&B, weddings, events, destination and festive moments, not generic templates.',
   },
   {
@@ -15,7 +15,7 @@ const faqs = [
   },
   {
     q: 'Do we need our own designer or agency?',
-    a: 'No. mi social creates from your own photos and brand direction. Many teams use it alongside their agency so everyone works from the same calendar and rules.',
+    a: 'No. MI SOCIAL creates from your own photos and brand direction. Many teams use it alongside their agency so everyone works from the same calendar and rules.',
   },
   {
     q: 'Can it post to Instagram automatically?',

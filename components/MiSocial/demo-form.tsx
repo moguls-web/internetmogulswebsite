@@ -29,7 +29,7 @@ export function DemoForm() {
       `City: ${value('city')}`,
     ].join('\n')
 
-    const subject = `mi social demo request: ${value('hotel')}`
+    const subject = `MI SOCIAL demo request: ${value('hotel')}`
     window.location.href = `mailto:${DEMO_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
     setSubmitted(true)
   }

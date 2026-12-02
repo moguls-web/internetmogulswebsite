@@ -4,7 +4,7 @@ const steps = [
   {
     step: 'Plan',
     title: 'Give the month direction',
-    body: 'Add your website and photos. mi social reads your property and builds a calendar around your goals, audience and season.',
+    body: 'Add your website and photos. MI SOCIAL reads your property and builds a calendar around your goals, audience and season.',
     image: '/mi-social/brand/morning-table.webp',
     alt: 'A hotel breakfast table set in morning light',
   },
@@ -36,7 +36,7 @@ export function HowItWorks() {
     <section id="how" className="scroll-mt-16 bg-muted py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-4 md:px-8">
         <div className="flex max-w-2xl flex-col gap-4">
-          <p className="text-sm font-bold uppercase tracking-widest text-primary">How mi social works</p>
+          <p className="text-sm font-bold uppercase tracking-widest text-primary">How MI SOCIAL works</p>
           <h2 className="text-balance text-3xl font-extrabold leading-tight tracking-tight md:text-4xl">
             From scattered photos to a considered month, in one workspace.
           </h2>

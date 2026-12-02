@@ -1,3 +1,5 @@
+import Image from 'next/image'
+
 const stories = [
   {
     type: 'Luxury wedding & MICE resort',
@@ -20,12 +22,12 @@ const stories = [
 ]
 
 const voices = [
-  { name: 'Mr. Vikramjit Singh', hotel: 'Lemon Tree Hotels' },
-  { name: 'Mrs. Divya Agha', hotel: 'Fortune Hotels' },
-  { name: 'Mr. Mansur Mehta', hotel: 'Suba Hotels' },
-  { name: 'Mr. Rameshvar Shah', hotel: 'Royal Tulip, Chitwan' },
-  { name: 'Mr. Arun Arora', hotel: 'The Corinthians Pune' },
-  { name: 'Mr. Danish Din', hotel: 'The Grand Dragon Ladakh' },
+  { name: 'Mr. Vikramjit Singh', hotel: 'Lemon Tree Hotels', image: '/VikramjitSingh.jpg' },
+  { name: 'Mrs. Divya Agha', hotel: 'Fortune Hotels', image: '/Divya-Agha.jpg' },
+  { name: 'Mr. Mansur Mehta', hotel: 'Suba Hotels', image: '/MansurMehta.jpg' },
+  { name: 'Mr. Rameshvar Shah', hotel: 'Royal Tulip, Chitwan', image: '/Rameshvar-Shah.jpg' },
+  { name: 'Mr. Arun Arora', hotel: 'The Corinthians Pune', image: '/ArunArora.jpg' },
+  { name: 'Mr. Danish Din', hotel: 'The Grand Dragon Ladakh', image: '/DanishDin.jpg' },
 ]
 
 export function Results() {
@@ -38,7 +40,7 @@ export function Results() {
             Content that shows up on the balance sheet.
           </h2>
           <p className="text-pretty leading-relaxed text-muted-foreground">
-            Selected Internet Moguls growth stories. The same hospitality thinking now powers every mi social calendar.
+            Selected Internet Moguls growth stories. The same hospitality thinking now powers every MI SOCIAL calendar.
           </p>
         </div>
 
@@ -59,24 +61,33 @@ export function Results() {
           ))}
         </ul>
 
-        <div className="mt-14">
-          <h3 className="text-lg font-bold">Hoteliers who work with our team</h3>
-          <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-16 border-t pt-12">
+          <div className="flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <p className="text-xs font-bold uppercase tracking-widest text-primary">Trusted leadership</p>
+              <h3 className="mt-1 text-2xl font-extrabold tracking-tight">Hoteliers who work with our team</h3>
+            </div>
+            <p className="text-sm text-muted-foreground">Hospitality leaders across India &amp; South Asia</p>
+          </div>
+
+          <ul className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
             {voices.map((voice) => (
-              <li key={voice.name} className="flex items-center gap-4 rounded-[1.05rem] border bg-card p-4">
-                <span
-                  className="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent text-sm font-bold text-accent-foreground"
-                  aria-hidden="true"
-                >
-                  {voice.name
-                    .replace(/^(Mr|Mrs|Ms)\.\s/, '')
-                    .split(' ')
-                    .map((part) => part[0])
-                    .join('')}
-                </span>
-                <div className="flex flex-col">
-                  <span className="font-bold">{voice.name}</span>
-                  <span className="text-sm text-muted-foreground">{voice.hotel}</span>
+              <li
+                key={voice.name}
+                className="group flex flex-col overflow-hidden rounded-[1.25rem] border bg-card transition-shadow hover:shadow-md"
+              >
+                <div className="relative aspect-[4/5] w-full overflow-hidden bg-muted">
+                  <Image
+                    src={voice.image}
+                    alt={voice.name}
+                    fill
+                    sizes="(min-width: 1024px) 16vw, (min-width: 640px) 33vw, 50vw"
+                    className="object-cover object-top transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+                <div className="flex flex-1 flex-col justify-center p-3.5">
+                  <span className="text-sm font-bold leading-snug">{voice.name}</span>
+                  <span className="mt-0.5 text-xs text-muted-foreground leading-snug">{voice.hotel}</span>
                 </div>
               </li>
             ))}

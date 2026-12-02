@@ -23,9 +23,9 @@ const manrope = Manrope({
 })
 
 export const metadata: Metadata = {
-  title: "mi social for Hotels | AI social media calendar by Hotel Moguls",
+  title: "MI SOCIAL for Hotels | AI social media calendar by Hotel Moguls",
   description:
-    "mi social plans, creates and schedules a month of on-brand social content for hotels. Built by Internet Moguls, the hospitality-only team trusted by 800+ hoteliers since 2009. Book a demo.",
+    "MI SOCIAL plans, creates and schedules a month of on-brand social content for hotels. Built by Internet Moguls, the hospitality-only team trusted by 800+ hoteliers since 2009. Book a demo.",
   icons: {
     icon: "/mi-social/brand/mi-social-icon.png",
     apple: "/mi-social/brand/mi-social-icon.png",
