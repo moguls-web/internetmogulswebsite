@@ -314,3 +314,27 @@ body{
     display: none;
   }
 }
+/* Venue Nexus page tokens */
+@theme {
+  --color-vn-ink: #111111;
+  --color-vn-ink2: #4d4d4d;
+  --color-vn-line: #e6e6e6;
+  --color-vn-soft: #f5f5f5;
+  --color-vn-red: #d7262e;
+  --color-vn-red-dark: #b81e25;
+  --color-vn-wine: #9b1b22;
+}
+
+@keyframes vn-rise {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes vn-fade {
+  from { opacity: 0.2; }
+  to { opacity: 1; }
+}
+
+/* token used by the mi social page (value is set in app/mi-social/mi-social.css) */
+@theme inline {
+  --color-primary-hover: var(--primary-hover);
+}

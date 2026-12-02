@@ -19,6 +19,7 @@ import ClientLogo from "@/components/ClientLogo"
 import { services } from "@/data/serviceData"
 import { Metadata } from "next"
 export const metadata: Metadata = {
+    robots: { index: false, follow: false, nocache: true, googleBot: { index: false, follow: false } },
   title: "Hotel Digital Marketing | Internet Moguls - Hospitality Digital Marketing Company in Delhi, India",
   description:
     "7 Time award winning Internet moguls is a Digital Marketing + Revenue management company helping Hotels sell more Rooms, FNB, more banquet & spa bookings .",

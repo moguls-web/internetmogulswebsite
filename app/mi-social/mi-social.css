@@ -1,0 +1,41 @@
+/* mi social brand tokens, scoped so the rest of the site is unaffected */
+.mi-social {
+  color-scheme: light;
+  --background: #ffffff;
+  --foreground: #111111;
+  --card: #ffffff;
+  --card-foreground: #111111;
+  --popover: #ffffff;
+  --popover-foreground: #111111;
+  --primary: #df1028;
+  --primary-hover: #bd0b20;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f5f5;
+  --secondary-foreground: #111111;
+  --muted: #f5f5f5;
+  --muted-foreground: #5e5e5e;
+  --accent: #fff0f2;
+  --accent-foreground: #bd0b20;
+  --destructive: #a52e28;
+  --border: #e5e5e5;
+  --input: #d1d1d1;
+  --ring: #df1028;
+  --ink: #111111;
+  --ink-foreground: #fafafa;
+  --ink-muted: #bdbdbd;
+  background: #ffffff;
+  color: #111111;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.mi-social .animate-marquee {
+  animation: marquee 40s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mi-social .animate-marquee { animation: none; }
+}

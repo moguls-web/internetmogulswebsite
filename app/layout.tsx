@@ -2,6 +2,7 @@ import type React from "react"
 import "./globals.css"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
+import { HideOnRoutes } from "@/components/hide-on-routes"
 
 export default function RootLayout({
   children,
@@ -79,9 +80,13 @@ gtag('config', 'G-ND2BM4DBVZ');
           />
         </noscript>
 
-        <Header />
+        <HideOnRoutes prefixes={["/venue-nexus", "/mi-social"]}>
+          <Header />
+        </HideOnRoutes>
         {children}
-        <Footer />
+        <HideOnRoutes prefixes={["/venue-nexus", "/mi-social"]}>
+          <Footer />
+        </HideOnRoutes>
       </body>
     </html>
   )
