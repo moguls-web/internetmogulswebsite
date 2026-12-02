@@ -33,8 +33,8 @@ export default function HomeDemoPage() {
       <FounderVideoSection />
       <ChallengesSection />
       <ServicesSection services={services.slice(0, 6)} isHomePage={true} />
-      <PaidGuestTrackerSection />
-      <AISection />
+      {/* <PaidGuestTrackerSection /> */}
+      {/* <AISection /> */}
       <MogulsIntelligence />
       <ProcessSection />
       <ResultsSection />
